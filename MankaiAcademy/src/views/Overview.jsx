@@ -2,6 +2,8 @@
 import DonutChart from "../components/DonutChart";
 import progressImg from "../img/stat-progress.png";
 import retakeImg from "../img/stat-retake.png";
+import CourseDropdown from "../components/CourseDropdown";
+import "/src/views/css/Overview.css";
 
 
 function Overview() {
@@ -17,7 +19,6 @@ function Overview() {
       </header>
 
       <section className="stats-row">
-        {/* Card 1 - Ảnh */}
         <div className="stat-card-img">
             <img src={progressImg} alt="Môn học theo lộ trình" />
             <div className="stat-overlay">
@@ -26,7 +27,6 @@ function Overview() {
             </div>
         </div>
 
-        {/* Card 2 - Ảnh */}
         <div className="stat-card-img">
             <img src={retakeImg} alt="Môn học lại" />
             <div className="stat-overlay">
@@ -36,15 +36,12 @@ function Overview() {
         </div>
         </section>
 
-
-      {/* React + biểu đồ */}
       <section className="card react-card">
-        <div className="react-card__header">
-          <div className="react-card__left">
-            <h2>React.js</h2>
-            <button className="status-pill">Đủ điều kiện</button>
-          </div>
-          <button className="btn-outline">Chi tiết điểm</button>
+        <div className="course-header">
+          <CourseDropdown />
+          <span className="status-pill status-pill--bad">
+            Đủ điều kiện
+          </span>
         </div>
 
         <div className="charts-row">

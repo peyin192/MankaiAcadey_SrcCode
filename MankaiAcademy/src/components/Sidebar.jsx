@@ -1,5 +1,6 @@
 // src/components/Sidebar.jsx
 import LogoImg from "../img/Logo.png";
+import "/src/views/css/Sidebar.css"
 
 // icon menu
 import overviewIcon from "../img/status-up.png";
@@ -23,7 +24,6 @@ function Sidebar({ activePage, onChangePage }) {
 
   return (
     <aside className="sidebar">
-      {/* LOGO = ẢNH */}
       <div className="logo">
         <img src={LogoImg} alt="RKEI Edu" className="logo-img" />
       </div>
@@ -44,7 +44,6 @@ function Sidebar({ activePage, onChangePage }) {
         ))}
       </nav>
 
-      {/* ĐƯỜNG KẺ */}
       <hr className="sidebar-divider" />
 
       {/* PROFILE */}
@@ -59,8 +58,8 @@ function Sidebar({ activePage, onChangePage }) {
         <div className="profile-info">
           <h3>Nguyễn Ánh Viên</h3>
           <span className="student-code">PTIT242</span>
+          <br /><br />
 
-          {/* Khối 240 x 96 */}
           <div className="profile-fields">
             <div className="profile-field">
               <img src={dobIcon} alt="" className="field-icon-img" />
@@ -82,10 +81,6 @@ function Sidebar({ activePage, onChangePage }) {
           </div>
         </div>
       </div>
-
-
-      {/* ĐƯỜNG KẺ */}
-      <hr className="sidebar-divider" />
 
       {/* LOGOUT */}
         <button className="logout-btn">
